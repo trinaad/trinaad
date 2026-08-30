@@ -8,12 +8,9 @@ I enjoy building practical software, learning new technologies, and solving prob
 
 ## 👨‍💻 About Me
 
-- 💼 Software Developer
-- 🎓 Computer Science graduate from VIT-AP University
+- 🎓 Computer Science graduate from VIT University
+- ☁️ AWS Cloud Practitioner & Azure AI Certified
 - 🌱 Currently exploring **AI, Machine Learning & Cloud Technologies**
-- 💻 Experienced with **Angular, TypeScript & Web Applications**
-- 🐍 Working with **Python & Machine Learning**
-- ☁️ Interested in **Cloud & Generative AI**
 - 🚀 Currently building and improving my technical portfolio
 
 ---
@@ -33,7 +30,6 @@ I enjoy building practical software, learning new technologies, and solving prob
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ### AI / Data
-![Python](https://img.shields.io/badge/Python-ML-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-000000?style=for-the-badge)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge)
 
@@ -42,8 +38,8 @@ I enjoy building practical software, learning new technologies, and solving prob
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=trinaad&show_icons=true&theme=dark&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trinaad&layout=compact&theme=dark&hide_border=true" height="170"/>
 </p>
 
 ---
@@ -51,21 +47,15 @@ I enjoy building practical software, learning new technologies, and solving prob
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=true"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=trinaad&theme=dark&hide_border=true"/>
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 AI / Machine Learning
-Projects involving Python, machine learning, data analysis and AI.
-
-### 🌐 Web Development
-Production-oriented web applications using Angular, TypeScript and modern web technologies.
-
-### ☁️ Cloud & AI
-Exploring cloud-based AI applications and modern AI technologies.
+- 🤖 **[Project Name](https://github.com/trinaad/repo-name)** — one-line description of what it does
+- 🌐 **[Project Name](https://github.com/trinaad/repo-name)** — one-line description of what it does
 
 ---
 
