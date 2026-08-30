@@ -54,8 +54,8 @@ I enjoy building practical software, learning new technologies, and solving prob
 
 ## 🚀 Featured Projects
 
-- 🤖 **[Project Name](https://github.com/trinaad/repo-name)** — one-line description of what it does
-- 🌐 **[Project Name](https://github.com/trinaad/repo-name)** — one-line description of what it does
+- 🤖 **[Personal-Finance-Tracker](https://github.com/trinaad/Personal-Finance-Tracker)** — Track your Expenses
+
 
 ---
 
