@@ -54,8 +54,8 @@ I enjoy building practical software, learning new technologies, and solving prob
 
 ## 🚀 Featured Projects
 
-- 🤖 **[Personal-Finance-Tracker](https://github.com/trinaad/Personal-Finance-Tracker)** — Track your Expenses
-
+- 🤖 **[GitHub Agent](https://github.com/trinaad/github-agent)** — AI agent that manages GitHub repos through natural language, with live-streamed multi-step reasoning. Built with Angular, Node, and LLM tool-calling.
+- 💰 **[Personal-Finance-Tracker](https://github.com/trinaad/Personal-Finance-Tracker)** — Track your expenses
 
 ---
 
