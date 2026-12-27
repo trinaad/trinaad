@@ -11,7 +11,6 @@
 
 web developer · angular + typescript · aws + azure ai certified
 
-open to freelance angular work → trinaadpotluri@gmail.com
 
 - **site** → [trinaad.netlify.app](https://trinaad.netlify.app/?ref=github)
 - **linkedin** → [trinaadpotluri](https://www.linkedin.com/in/trinaadpotluri/)
