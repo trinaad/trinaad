@@ -20,4 +20,4 @@ web developer · angular + typescript · aws + azure ai certified
 - [github-agent](https://github.com/trinaad/github-agent): AI agent that manages GitHub repos through natural language (Angular, Node, Groq)
 - [retro-price-tracker](https://github.com/trinaad/retro-price-tracker): tracks eBay prices for retro gaming gear and emails you when they drop (Angular, Node, SQLite)
 - [personal-finance-tracker](https://github.com/trinaad/Personal-Finance-Tracker): MERN app for tracking expenses
-- - [ngx-draftsave](https://github.com/trinaad/ngx-draftsave): my npm package that autosaves Angular form drafts → [npm](https://www.npmjs.com/package/ngx-draftsave)
+- [ngx-draftsave](https://github.com/trinaad/ngx-draftsave): my npm package that autosaves Angular form drafts → [npm](https://www.npmjs.com/package/ngx-draftsave)
